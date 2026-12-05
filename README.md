@@ -16,6 +16,7 @@ Developed a machine learning-based anomaly detection system to identify suspicio
 - Implemented role-based filtering, anomaly scoring, and real-time predictions on manually entered access sessions
 
 🔗 Project Repository: https://github.com/kmohamed04/healthcare-ai-threat-detection
+------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Windows SOC Authentication Lab
 Simulated a Security Operations Center investigation using Windows event logs and Splunk SIEM.
