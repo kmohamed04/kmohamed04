@@ -5,17 +5,6 @@
 
 ---
 
-### Windows SOC Authentication Lab
-Simulated a Security Operations Center investigation using Windows event logs and Splunk SIEM.
-
-- Detected **failed logins (Event ID 4625)** indicating brute-force attempts
-- Investigated **successful logins (Event ID 4624)** after authentication attempts
-- Monitored **process creation (Event ID 4688)** for suspicious execution
-- Built Splunk searches to analyze authentication activity
-- Documented findings with SOC-style incident reports
-
-🔗 Project Repository: https://github.com/kmohamed04/windows-soc-authentication-lab
-
  ### Healthcare AI Threat Detection
 
 Developed a machine learning-based anomaly detection system to identify suspicious healthcare access activity using Python and Scikit-learn.
@@ -27,6 +16,19 @@ Developed a machine learning-based anomaly detection system to identify suspicio
 - Implemented role-based filtering, anomaly scoring, and real-time predictions on manually entered access sessions
 
 🔗 Project Repository: https://github.com/kmohamed04/healthcare-ai-threat-detection
+
+### Windows SOC Authentication Lab
+Simulated a Security Operations Center investigation using Windows event logs and Splunk SIEM.
+
+- Detected **failed logins (Event ID 4625)** indicating brute-force attempts
+- Investigated **successful logins (Event ID 4624)** after authentication attempts
+- Monitored **process creation (Event ID 4688)** for suspicious execution
+- Built Splunk searches to analyze authentication activity
+- Documented findings with SOC-style incident reports
+
+🔗 Project Repository: https://github.com/kmohamed04/windows-soc-authentication-lab
+
+---
 
 ## 📜 Certifications
  CompTIA Security+ SY0-701
